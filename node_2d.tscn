@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b13cm17unqt4h"]
+
+[ext_resource type="Script" uid="uid://ddwn7o4mrg2fu" path="res://node_2d.gd" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=2060171429]
+script = ExtResource("1_wtcfe")
+
+[node name="Label" type="Label" parent="." unique_id=1909865534]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 537.0
+offset_top = 98.0
+offset_right = 583.0
+offset_bottom = 321.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 80
+text = "0
+"
+
+[node name="Button" type="Button" parent="." unique_id=75860668]
+anchors_preset = -1
+offset_left = 487.0
+offset_top = 395.0
+offset_right = 637.55005
+offset_bottom = 458.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+text = "ADD"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=1833101730]
+offset_left = 488.0
+offset_top = 471.0
+offset_right = 638.0
+offset_bottom = 521.0
+theme_override_font_sizes/font_size = 30
+text = "UPGRADE"
+
+[node name="Button3" type="Button" parent="." unique_id=664081054]
+offset_left = 489.0
+offset_top = 531.0
+offset_right = 638.0
+offset_bottom = 584.0
+theme_override_font_sizes/font_size = 30
+text = "BIG CLICK"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
